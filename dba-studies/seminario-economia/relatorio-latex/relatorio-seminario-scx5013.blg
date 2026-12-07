@@ -1,0 +1,19 @@
+[0] Config.pm:328> INFO - This is Biber 2.21
+[0] Config.pm:331> INFO - Logfile is 'relatorio-seminario-scx5013.blg'
+[21] biber-darwin:342> INFO - === Mon Dec  7, 2026, 11:08:28
+[26] Biber.pm:421> INFO - Reading 'relatorio-seminario-scx5013.bcf'
+[55] Biber.pm:1002> INFO - Found 5 citekeys in bib section 0
+[61] Biber.pm:4487> INFO - Processing section 0
+[64] Biber.pm:4678> INFO - Looking for bibtex file 'referencias.bib' for section 0
+[65] bibtex.pm:1713> INFO - LaTeX decoding ...
+[66] bibtex.pm:1519> INFO - Found BibTeX data source 'referencias.bib'
+[86] UCollate.pm:68> INFO - Overriding locale 'pt-BR' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[86] UCollate.pm:68> INFO - Overriding locale 'pt-BR' defaults 'variable = shifted' with 'variable = non-ignorable'
+[86] Biber.pm:4307> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'pt-BR'
+[86] Biber.pm:4313> INFO - No sort tailoring available for locale 'pt-BR'
+[92] UCollate.pm:68> INFO - Overriding locale 'pt-BR' defaults 'variable = shifted' with 'variable = non-ignorable'
+[92] UCollate.pm:68> INFO - Overriding locale 'pt-BR' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[92] Biber.pm:4307> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'pt-BR'
+[92] Biber.pm:4313> INFO - No sort tailoring available for locale 'pt-BR'
+[95] bbl.pm:676> INFO - Writing 'relatorio-seminario-scx5013.bbl' with encoding 'UTF-8'
+[96] bbl.pm:779> INFO - Output to relatorio-seminario-scx5013.bbl

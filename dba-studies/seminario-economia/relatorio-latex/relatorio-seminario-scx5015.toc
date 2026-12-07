@@ -1,0 +1,27 @@
+\babel@toc {brazilian}{}\relax 
+\contentsline {section}{\numberline {1}Introdução}{2}{section.1}%
+\contentsline {section}{\numberline {2}Objetivos do modelo}{2}{section.2}%
+\contentsline {section}{\numberline {3}Descrição do modelo}{2}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Agentes do modelo}{2}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Resultados do modelo na prática}{3}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Regras de evolução temporal}{3}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Regras autorregressivas de ordem 1 - AR(1)}{5}{subsection.3.4}%
+\contentsline {subsubsection}{\numberline {3.4.1}O que são as relações AR(1)}{5}{subsubsection.3.4.1}%
+\contentsline {subsubsection}{\numberline {3.4.2}Uso nas expectativas}{6}{subsubsection.3.4.2}%
+\contentsline {subsubsection}{\numberline {3.4.3}Uso nos processos exógenos}{7}{subsubsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.5}Calibração para as contas nacionais}{7}{subsection.3.5}%
+\contentsline {subsubsection}{\numberline {3.5.1}Estratégia de calibração}{7}{subsubsection.3.5.1}%
+\contentsline {subsubsection}{\numberline {3.5.2}Matriz insumo-produto}{8}{subsubsection.3.5.2}%
+\contentsline {subsubsection}{\numberline {3.5.3}Consistência fluxo-estoque}{9}{subsubsection.3.5.3}%
+\contentsline {subsection}{\numberline {3.6}Mercados com fricção (``Search and Matching'')}{10}{subsection.3.6}%
+\contentsline {subsection}{\numberline {3.7}Resumo do comportamento dos agentes}{10}{subsection.3.7}%
+\contentsline {section}{\numberline {4}Resultados do modelo}{11}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Metodologia para mensuração de performance}{11}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Discussão dos resultados}{12}{subsection.4.2}%
+\contentsline {section}{\numberline {5}Críticas e sugestões de alterações no modelo}{13}{section.5}%
+\contentsline {section}{Referências}{14}{section*.2}%
+\contentsline {section}{\numberline {A}Observações}{15}{appendix.A}%
+\contentsline {section}{\numberline {B}Anexos opcionais}{15}{appendix.B}%
+\contentsline {subsection}{\numberline {B.1}ODD+D - resumo sintético do BeforeIT (gerado por IA)}{15}{subsection.B.1}%
+\contentsline {subsection}{\numberline {B.2}Varredura de complexidade do BeforeIT (gerada por IA a partir do modelo do Prof. Camilo Neto)}{16}{subsection.B.2}%
+\contentsline {paragraph}{O modelo como sistema complexo}{16}{section*.6}%
